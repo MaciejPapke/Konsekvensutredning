@@ -1,0 +1,2 @@
+def kulturminner(state):
+  pass

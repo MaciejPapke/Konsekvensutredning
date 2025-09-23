@@ -1,0 +1,2 @@
+def friluftsliv(state):
+  pass

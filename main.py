@@ -1,7 +1,12 @@
+from word.create_filled_word_file import create_filled_word_file
+from analyses.run_analyses import run_analyses
+from state.init_state import init_state
+
+
 def main():
-  """Main function for the Konsekvensutredning project."""
-  print("Welcome to Konsekvensutredning!")
-  print("This is a placeholder for your project.")
+  state = init_state()
+  # run_analyses(state)
+  create_filled_word_file(state)
 
 
 if __name__ == "__main__":
