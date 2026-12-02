@@ -1,3 +1,4 @@
-OUTPUT_DIR = "D:/_MaciejPapke_arbeidsmappe/2025-09-23_Konsekvensutredning-planprogram/output/"
+# Edit these paths to point at your own input/output folders.
+OUTPUT_DIR = "output/"
 OUTPUT_FILE_NAME_POSTFIX = "_konsekvensutredning.docx"
-INPUT_FILE_DIR = "D:/_MaciejPapke_arbeidsmappe/2025-09-23_Konsekvensutredning-planprogram/input/"
+INPUT_FILE_DIR = "input/"
