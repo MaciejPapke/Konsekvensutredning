@@ -10,10 +10,16 @@ keeping the formatting identical between cases.
 
 This tool separates the three things that actually change:
 
-- **state** — the case facts and the submitted proposal: journal post number, gårds- og
+- **state** - the case facts and the submitted proposal: journal post number, gårds- og
   bruksnummer, current land use and purpose, applicable plans
-- **analyses** — one function per theme, each returning consequences and an assessment
-- **document** — Word output assembled from the state and the analyses
+- **analyses** - one function per theme, each returning consequences and an assessment
+- **document** - Word output assembled from the state and the analyses
+
+![The generated document: the case overview table and the fifteen-theme assessment table](docs/generated-report.png)
+
+*What `python main.py` produces today: the structure, the heading, both tables and their
+formatting. Every assessment cell reads "Ikke vurdert" because the analyses are still
+stubs - that is the seam the repo is about.*
 
 ## Status
 

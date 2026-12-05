@@ -148,16 +148,15 @@ def format_text(paragraph, bold=False, italic=False, underline=False,
 
 
 def save_document(doc, filename):
-  """Save the document to a file."""
+  """Save the document to a file. The path is used as given (see constants.OUTPUT_DIR)."""
   if not filename.endswith('.docx'):
     filename += '.docx'
-  # Create output directory if it doesn't exist
-  output_dir = 'output'
-  if not os.path.exists(output_dir):
+  # Create the output directory if it doesn't exist
+  output_dir = os.path.dirname(filename)
+  if output_dir and not os.path.exists(output_dir):
     os.makedirs(output_dir)
-  filepath = os.path.join(output_dir, filename)
-  doc.save(filepath)
-  return filepath
+  doc.save(filename)
+  return filename
 
 
 def add_picture(doc, image_path, width=None, height=None, alignment='left'):
